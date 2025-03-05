@@ -13,7 +13,7 @@
 - Générer des images et bannières automatiquement selon le contexte des articles.
 
 ## 📋 Liens rapides
-- [Architecture](https://github.com/TON_REPO/wiki/Architecture)
-- [API](https://github.com/TON_REPO/wiki/API)
-- [Scraping](https://github.com/TON_REPO/wiki/Scraping)
-- [RAG](https://github.com/TON_REPO/wiki/RAG)
+- [Architecture](https://github.com/blog-wizard/wiki/Architecture)
+- [API](https://github.com/blog-wizard/wiki/API)
+- [Scraping](https://github.com/blog-wizard/wiki/Scraping)
+- [RAG](https://github.com/blog-wizard/wiki/RAG)
