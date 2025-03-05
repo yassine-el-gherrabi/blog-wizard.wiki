@@ -13,7 +13,7 @@
 - Générer des images et bannières automatiquement selon le contexte des articles.
 
 ## 📋 Liens rapides
-- [Architecture](https://github.com/yassine-el-gherrabi/blog-wizard/wiki/Architecture)
-- [API](https://github.com/yassine-el-gherrabi/blog-wizard/wiki/API)
-- [Scraping](https://github.com/yassine-el-gherrabi/blog-wizard/wiki/Scraping)
-- [RAG](https://github.com/yassine-el-gherrabi/blog-wizard/wiki/RAG)
+- [Architecture](https://github.com/yassine-el-gherrabi/blog-wizard/wiki/%F0%9F%8F%97%EF%B8%8F-Architecture)
+- [API](https://github.com/yassine-el-gherrabi/blog-wizard/wiki/%F0%9F%93%A1-API)
+- [Scraping](https://github.com/yassine-el-gherrabi/blog-wizard/wiki/%F0%9F%95%B8%EF%B8%8F-Scraping)
+- [RAG](https://github.com/yassine-el-gherrabi/blog-wizard/wiki/%F0%9F%A7%A0-RAG-(Retriever%E2%80%90Augmented-Generation))
